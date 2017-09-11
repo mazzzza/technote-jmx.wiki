@@ -27,5 +27,10 @@ test 4
 starting horizontal rules
 ---
 ending horizontal rules
-*emphasis
--emphasis
+*emphasis*
+
+-emphasis-
+
+** strong emphasis **
+
+-- strong emphasis --
