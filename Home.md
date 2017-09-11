@@ -29,5 +29,5 @@ starting horizontal rules
 ending horizontal rules
 *emphasis*
 
-** strong emphasis **
+**strong emphasis**
 
