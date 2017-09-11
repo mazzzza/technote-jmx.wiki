@@ -23,3 +23,7 @@ test 4
 2 ordered list
 
     code block
+
+starting horizontal rules
+---
+ending horizontal rules
