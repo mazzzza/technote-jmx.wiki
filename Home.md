@@ -27,7 +27,9 @@ test 4
 starting horizontal rules
 ---
 ending horizontal rules
+
 *emphasis*
 
 **strong emphasis**
 
+<http://test.org>
