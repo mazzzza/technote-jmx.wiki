@@ -1,4 +1,16 @@
 Welcome to the technote-jmx wiki!
+# Techs used
+    org.apache.commons.configuration.Configuration
+    #getString("environment")
+The class is used to read property data
+
+    com.google.inject.AbstractModule
+    #configure()
+The `configure()` is overridden and is used to bind interface to concrete class and other initialization
+
+
+
+
 # Header 1
 text 1
 test 2
