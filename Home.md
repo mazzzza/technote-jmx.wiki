@@ -8,7 +8,9 @@ The class is used to read property data
     #configure()
 The `configure()` is overridden and is used to bind interface to concrete class and other initialization
     #bind
+
 ex)
+
     bind(JedisPool[].class).annotatedWith(com.google.inject.name.Names.named(name)).toInstance(poolTable);
     bind(JedisEventBus.class);
 
